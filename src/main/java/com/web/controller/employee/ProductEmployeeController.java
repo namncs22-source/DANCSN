@@ -1,0 +1,39 @@
+package com.web.controller.employee;
+
+import com.web.entity.Product;
+import com.web.repository.ProductImageRepository;
+import com.web.service.CategoryService;
+import com.web.service.ProductService;
+import com.web.utils.TypeSystem;
+import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.stereotype.Controller;
+import org.springframework.ui.Model;
+import org.springframework.web.bind.annotation.GetMapping;
+import org.springframework.web.bind.annotation.RequestMapping;
+import org.springframework.web.bind.annotation.RequestParam;
+
+@Controller
+@RequestMapping(TypeSystem.EMPLOYEE_URL+ "/product")
+public class ProductEmployeeController {
+
+    @Autowired
+    private ProductService productService;
+
+    @Autowired
+    private CategoryService categoryService;
+
+
+    @Autowired
+    private ProductImageRepository productImageRepository;
+
+
+    @GetMapping("/list")
+    public String viewPage(Model model){
+        model.addAttribute("listCategory", categoryService.findAllList());
+        model.addAttribute("totalProduct", productService.totalProduct());
+        return "employee/product.html";
+    }
+
+
+
+}

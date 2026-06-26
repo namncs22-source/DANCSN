@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="170" height="200" viewBox="0 0 170 200">
+  <!-- Thân sách -->
+  <rect x="0" y="0" width="170" height="200" rx="4" fill="#1a1a1a"/>
+  <!-- Gáy sách bên trái -->
+  <rect x="0" y="0" width="22" height="200" rx="4" fill="#000000"/>
+  <!-- Đường highlight gáy -->
+  <rect x="19" y="0" width="3" height="200" fill="#333333"/>
+  <!-- Trang sách -->
+  <rect x="23" y="6" width="140" height="188" rx="2" fill="#ffffff"/>
+  <!-- Đường kẻ trang -->
+  <line x1="37" y1="38" x2="149" y2="38" stroke="#cccccc" stroke-width="1.2"/>
+  <line x1="37" y1="56" x2="149" y2="56" stroke="#cccccc" stroke-width="1.2"/>
+  <line x1="37" y1="74" x2="149" y2="74" stroke="#cccccc" stroke-width="1.2"/>
+  <line x1="37" y1="92" x2="149" y2="92" stroke="#cccccc" stroke-width="1.2"/>
+  <line x1="37" y1="110" x2="115" y2="110" stroke="#cccccc" stroke-width="1.2"/>
+  <!-- Bookmark -->
+  <polygon points="135,6 151,6 151,34 143,26 135,34" fill="#555555"/>
+</svg>
